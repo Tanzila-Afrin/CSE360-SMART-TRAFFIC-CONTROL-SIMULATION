@@ -12,21 +12,6 @@
 
 ---
 
-
-## 👨‍💻 Developed by
-
-**Developed by [Azizul Abedin Azmi](https://github.com/azizulabedinazmi)**
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-Azizul%20Abedin%20Azmi-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/azizulabedinazmi)
-
-[![ORCID](https://img.shields.io/badge/ORCID-0009--0003--5269--6900-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0003-5269-6900)
-
-</div>
-
----
-
 ## 🚦 Project Title
 
 **Smart Traffic Control System with Adaptive Timing and Real-time Visualization 🎮**
